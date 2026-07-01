@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Qendra Dielli</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- VISUAL BACKGROUND LAYER (Stays exactly the same) -->
+    <div class="sky-container">
+        <div class="happy-sun">
+            <div class="sun-face">
+                <div class="sun-eyes"></div>
+                <div class="sun-smile"></div>
+            </div>
+            <div class="ray r1"></div>
+            <div class="ray r2"></div>
+            <div class="ray r3"></div>
+            <div class="ray r4"></div>
+        </div>
+        <div class="cloud c1"></div>
+        <div class="cloud c2"></div>
+        <div class="cloud c3"></div>
+    </div>
+
+    <!-- MAIN NAV HEADER -->
+    <header>
+        <div class="logo">☀️ Qendra Dielli</div>
+        <button class="mobile-menu-toggle" aria-label="Menu">&#9776;</button>
+        <nav id="main-nav">
+            <a href="index.html">Kreu</a>
+            <a href="about.html">Rreth Nesh</a>
+            <a href="services.html">Shërbimet</a>
+            <a href="contact.html" class="active">Kontakt</a>
+        </nav>
+    </header>
+
+    <!-- CONTACT DETAILS & EMAIL FORM -->
+    <main>
+        <section class="content-card">
+            <h2>Na Kontaktoni</h2>
+            <div class="contact-info">
+                <p>📍 <strong>Adresa:</strong> Metodija Mitevski 13/4, Fushë Tophanë</p>
+                <p>📞 <strong>Tel:</strong> 078-346-493 ose 070-791-155</p>
+                <p>✉️ <strong>Email:</strong> <a href="mailto:qendradielli2026@hotmail.com">qendradielli2026@hotmail.com</a></p>
+            </div>
+
+            <hr style="margin: 30px 0; border: none; border-top: 1px solid #e2e8f0;">
+
+            <h3>Dërgoni një Mesazh</h3>
+            
+            <!-- Secure Static Contact Form Endpoint -->
+            <!-- Instructions: Create a free account on formspree.io, confirm your email address, and drop your form ID token inside the action link below -->
+            <form action="https://formspree.io" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Emri dhe Mbiemri:</label>
+                    <input type="text" id="name" name="name" required placeholder="Shkruani emrin tuaj...">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Numri i Telefonit:</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Psh. 07X-XXX-XXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresa Email:</label>
+                    <input type="email" id="email" name="_replyto" required placeholder="shembull@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mesazhi Juaj:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Si mund t'ju ndihmojmë..."></textarea>
+                </div>
+
+                <!-- Anti-Spam protection field hidden from actual human eyes -->
+                <input type="text" name="_gotcha" style="display:none">
+
+                <button type="submit" class="btn-primary" style="border:none; cursor:pointer; width:100%;">Dërgo Mesazhin</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Qendra Dielli. Të gjitha të drejtat e rezervuara.</p>
+       
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
